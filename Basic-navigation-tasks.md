@@ -1,1 +1,1 @@
-# Basic navigation between waypoints
+# Basic navigation between waypoints (NavPoint.h)
